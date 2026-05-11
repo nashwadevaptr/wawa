@@ -8,3 +8,4 @@ max(mtcars$mpg)
 min(mtcars$mpg)
 boxplot(mtcars$mpg)
 >>>>>>> branch-baru
+barplot(mtcars$mpg)
